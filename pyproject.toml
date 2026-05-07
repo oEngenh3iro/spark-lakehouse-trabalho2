@@ -13,4 +13,6 @@ dependencies = [
     "pyodbc>=5.1.0",
     "pyspark==3.5.3",
     "python-dotenv>=1.0.0",
+    "mkdocs>=1.6.1",
+    "mkdocs-material>=9.7.6",
 ]

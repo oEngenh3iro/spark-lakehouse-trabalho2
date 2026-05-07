@@ -1,0 +1,23 @@
+site_name: Spark Lakehouse - Trabalho 2
+site_description: Apache Spark com MinIO e SQL Server - Delta Lake
+site_author: oEngenh3iro
+
+theme:
+  name: material
+  language: pt
+  palette:
+    primary: green
+    accent: light green
+
+nav:
+  - Home: index.md
+  - Arquitetura: arquitetura.md
+  - Notebooks:
+    - Setup SQL Server: notebooks/00_setup.md
+    - Extração para MinIO: notebooks/01_extracao.md
+    - CSV para Delta Lake: notebooks/02_delta.md
+    - Operações DML: notebooks/03_dml.md
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
